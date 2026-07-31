@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peek A Scoop – Thoughtfully Curated Hampers for Every Celebration</title>
+  <meta name="description" content="Peek A Scoop creates handcrafted gift hampers and return gifts for birthdays, baby showers, weddings, and festive occasions. Order now through Instagram." />
+  <meta name="keywords" content="gift hampers, return gifts, birthday hampers, baby shower gifts, wedding gifts, festive hampers, corporate gifts, personalized hampers, Peek A Scoop" />
+  <meta property="og:title" content="Peek A Scoop – Thoughtfully Curated Hampers" />
+  <meta property="og:description" content="Handcrafted hampers and return gifts for every celebration." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===========================
+       CSS CUSTOM PROPERTIES
+    =========================== */
+    :root {
+      --ivory: #FFFDF8;
+      --ivory-dark: #F5EFE0;
+      --blush: #F8D7DA;
+      --blush-deep: #e8b4bb;
+      --sage: #A8C3A0;
+      --sage-dark: #7ea877;
+      --gold: #D4AF37;
+      --gold-light: #e8cc6a;
+      --gold-pale: #f5e8a3;
+      --brown: #8C6A56;
+      --brown-dark: #6b4f3a;
+      --brown-light: #c4a48c;
+      --white: #ffffff;
+      --text-dark: #3a2a1e;
+      --text-mid: #6b5244;
+      --text-light: #9e8070;
+
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Poppins', sans-serif;
+
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 24px;
+      --radius-xl: 32px;
+
+      --shadow-soft: 0 4px 24px rgba(140,106,86,.08);
+      --shadow-md:   0 8px 40px rgba(140,106,86,.14);
+      --shadow-lg:   0 16px 64px rgba(140,106,86,.18);
+      --shadow-gold: 0 8px 32px rgba(212,175,55,.22);
+
+      --transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ===========================
+       RESET & BASE
+    =========================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--ivory);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ===========================
+       SCROLLBAR
+    =========================== */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--ivory-dark); }
+    ::-webkit-scrollbar-thumb { background: var(--blush-deep); border-radius: 99px; }
+
+    /* ===========================
+       UTILITIES
+    =========================== */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: linear-gradient(135deg, var(--blush), var(--gold-pale));
+      color: var(--brown);
+      font-family: var(--font-sans);
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: .4rem 1.2rem;
+      border-radius: 99px;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem,4vw,3rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .section-title em { color: var(--brown); font-style: italic; }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--text-light);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    /* ===========================
+       BUTTONS
+    =========================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-family: var(--font-sans);
+      font-size: .875rem;
+      font-weight: 500;
+      letter-spacing: .02em;
+      padding: .875rem 2rem;
+      border-radius: var(--radius-md);
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      white-space: nowrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #b8961f);
+      color: var(--ivory);
+      box-shadow: var(--shadow-gold);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(212,175,55,.38);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--brown);
+      border: 2px solid var(--brown-light);
+    }
+    .btn-secondary:hover {
+      background: var(--brown);
+      color: var(--ivory);
+      border-color: var(--brown);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      background: rgba(255,255,255,.12);
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,.5);
+      backdrop-filter: blur(8px);
+    }
+    .btn-outline-white:hover {
+      background: rgba(255,255,255,.25);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-instagram {
+      background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+      color: white;
+      box-shadow: 0 4px 20px rgba(220,39,67,.3);
+    }
+    .btn-instagram:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(220,39,67,.45);
+    }
+
+    .btn-sm { padding: .6rem 1.4rem; font-size: .8rem; border-radius: var(--radius-sm); }
+
+    /* ===========================
+       NAVBAR
+    =========================== */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 1.2rem 0;
+      transition: var(--transition);
+    }
+    #navbar.scrolled {
+      background: rgba(255,253,248,.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 2px 24px rgba(140,106,86,.12);
+      padding: .8rem 0;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    .nav-logo { display: flex; flex-direction: column; line-height: 1; }
+    .nav-logo .logo-main {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--brown);
+      letter-spacing: -.02em;
+    }
+    .nav-logo .logo-tagline {
+      font-size: .65rem;
+      font-weight: 400;
+      color: var(--text-light);
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .nav-links { display: flex; align-items: center; gap: .25rem; }
+    .nav-links a {
+      font-size: .875rem;
+      font-weight: 500;
+      color: var(--text-mid);
+      padding: .5rem .85rem;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 2px; left: 50%; right: 50%;
+      height: 2px;
+      background: var(--gold);
+      border-radius: 99px;
+      transition: var(--transition);
+    }
+    .nav-links a:hover { color: var(--brown); }
+    .nav-links a:hover::after { left: .85rem; right: .85rem; }
+    .nav-cta { display: flex; align-items: center; gap: 1rem; }
+
+    #mobile-menu-btn {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+    #mobile-menu-btn span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--brown);
+      border-radius: 99px;
+      transition: var(--transition);
+    }
+    #mobile-nav {
+      display: none;
+      position: fixed;
+      top: 70px; left: 0; right: 0;
+      background: rgba(255,253,248,.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      padding: 1.5rem 2rem 2rem;
+      flex-direction: column;
+      gap: .5rem;
+      box-shadow: var(--shadow-md);
+      border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    }
+    #mobile-nav.open { display: flex; }
+    #mobile-nav a {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-mid);
+      padding: .75rem 1rem;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+    #mobile-nav a:hover { background: var(--blush); color: var(--brown); }
+
+    /* ===========================
+       HERO SECTION
+    =========================== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: linear-gradient(135deg, #fdf5e8 0%, #fff8f0 40%, #fce8ec 100%);
+    }
+    .hero-bg-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: .45;
+      pointer-events: none;
+    }
+    .orb1 {
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, var(--blush) 0%, transparent 70%);
+      top: -150px; right: -100px;
+      animation: floatOrb 8s ease-in-out infinite;
+    }
+    .orb2 {
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, var(--gold-pale) 0%, transparent 70%);
+      bottom: -100px; left: -80px;
+      animation: floatOrb 10s ease-in-out infinite reverse;
+    }
+    .orb3 {
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, #d5e8d0 0%, transparent 70%);
+      top: 40%; left: 40%;
+      animation: floatOrb 12s ease-in-out infinite 2s;
+    }
+    @keyframes floatOrb {
+      0%,100% { transform: translate(0,0) scale(1); }
+      33%      { transform: translate(20px,-30px) scale(1.05); }
+      66%      { transform: translate(-15px,20px) scale(.97); }
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 4rem;
+      padding: 7rem 0 4rem;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-content { max-width: 560px; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: rgba(212,175,55,.12);
+      border: 1px solid rgba(212,175,55,.3);
+      color: var(--brown);
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: .4rem 1rem;
+      border-radius: 99px;
+      margin-bottom: 1.5rem;
+    }
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem,5vw,3.8rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text-dark);
+      margin-bottom: 1.5rem;
+    }
+    .hero-title em   { color: var(--brown); font-style: italic; }
+    .hero-title .gw  { color: var(--gold); }
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-light);
+      line-height: 1.75;
+      margin-bottom: 2.5rem;
+      max-width: 460px;
+    }
+    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(140,106,86,.1);
+    }
+    .stat-item { display: flex; flex-direction: column; gap: .2rem; }
+    .stat-number {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--brown);
+    }
+    .stat-label { font-size: .75rem; color: var(--text-light); letter-spacing: .05em; }
+
+    /* Hero Visual */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-image-wrap {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transform: perspective(1000px) rotateY(-3deg) rotateX(2deg);
+      transition: transform .6s ease;
+      width: 100%;
+    }
+    .hero-image-wrap img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+    }
+    .hero-image-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 60%, rgba(58,42,30,.15) 100%);
+    }
+
+    /* Floating cards */
+    .hero-float-card {
+      position: absolute;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,.6);
+      border-radius: var(--radius-md);
+      padding: .75rem 1.2rem;
+      box-shadow: var(--shadow-md);
+      z-index: 2;
+    }
+    .float-card-1 {
+      bottom: 2rem; left: -2.5rem;
+      animation: fc1 6s ease-in-out infinite;
+    }
+    .float-card-2 {
+      top: 2.5rem; right: -2rem;
+      animation: fc2 7s ease-in-out infinite 1s;
+    }
+    @keyframes fc1 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes fc2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
+    .float-card-icon { font-size: 1.5rem; margin-bottom: .2rem; }
+    .float-card-label { font-size: .7rem; color: var(--text-light); font-weight: 500; }
+    .float-card-value { font-size: .9rem; color: var(--text-dark); font-weight: 600; }
+
+    /* Decorative deco elements */
+    .hero-deco {
+      position: absolute;
+      pointer-events: none;
+      opacity: .18;
+      font-size: 5rem;
+    }
+    .hero-deco.d1 { top: 15%; left: 5%; animation: spin 20s linear infinite; }
+    .hero-deco.d2 { bottom: 20%; right: 3%; animation: spin 25s linear infinite reverse; }
+    .hero-deco.d3 { top: 60%; left: 45%; font-size: 3rem; animation: spin 15s linear infinite 3s; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+    /* ===========================
+       MARQUEE BAND
+    =========================== */
+    .marquee-band {
+      background: linear-gradient(135deg, var(--brown), var(--brown-dark));
+      padding: 1rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .marquee-track {
+      display: inline-flex;
+      gap: 3rem;
+      animation: marquee 25s linear infinite;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem;
+      color: var(--ivory);
+      font-family: var(--font-serif);
+      font-size: .9rem;
+      font-style: italic;
+    }
+    .marquee-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; }
+
+    /* ===========================
+       COLLECTIONS SECTION
+    =========================== */
+    #collections { padding: 6rem 0; background: var(--ivory); }
+    .section-header { text-align: center; margin-bottom: 3.5rem; }
+    .section-header .section-subtitle { margin: 0 auto; }
+    .collections-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1.75rem;
+    }
+    .collection-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+      position: relative;
+    }
+    .collection-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+    .card-image-wrap { position: relative; overflow: hidden; height: 220px; }
+    .card-image-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .6s cubic-bezier(.4,0,.2,1);
+    }
+    .collection-card:hover .card-image-wrap img { transform: scale(1.08); }
+    .card-badge {
+      position: absolute;
+      top: 1rem; left: 1rem;
+      background: rgba(255,253,248,.92);
+      backdrop-filter: blur(8px);
+      border-radius: 99px;
+      padding: .3rem .85rem;
+      font-size: .7rem;
+      font-weight: 600;
+      color: var(--brown);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .card-image-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top,rgba(58,42,30,.3) 0%,transparent 50%);
+      opacity: 0; transition: opacity .4s;
+    }
+    .collection-card:hover .card-image-overlay { opacity: 1; }
+    .card-body { padding: 1.5rem; }
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: .5rem;
+    }
+    .card-desc {
+      font-size: .85rem;
+      color: var(--text-light);
+      line-height: 1.65;
+      margin-bottom: 1.25rem;
+    }
+    .card-footer { display: flex; align-items: center; justify-content: space-between; }
+    .card-arrow {
+      display: flex; align-items: center; gap: .4rem;
+      font-size: .8rem; font-weight: 600;
+      color: var(--gold); transition: var(--transition);
+    }
+    .collection-card:hover .card-arrow { gap: .7rem; }
+
+    /* ===========================
+       WHY CHOOSE US
+    =========================== */
+    #why-us {
+      padding: 6rem 0;
+      background: linear-gradient(135deg,#fdf5e8 0%,#fff8f0 50%,#fce8ec 100%);
+    }
+    .why-us-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .why-features-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+    .feature-card {
+      background: rgba(255,255,255,.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      background: rgba(255,255,255,.92);
+    }
+    .feature-icon-wrap {
+      width: 52px; height: 52px;
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .icon-blush  { background: var(--blush); }
+    .icon-sage   { background: rgba(168,195,160,.3); }
+    .icon-gold   { background: rgba(212,175,55,.15); }
+    .icon-brown  { background: rgba(140,106,86,.12); }
+    .feature-title {
+      font-family: var(--font-serif);
+      font-size: 1.05rem; font-weight: 600;
+      color: var(--text-dark); margin-bottom: .5rem;
+    }
+    .feature-desc { font-size: .82rem; color: var(--text-light); line-height: 1.65; }
+
+    /* ===========================
+       ABOUT SECTION
+    =========================== */
+    #about { padding: 6rem 0; background: var(--ivory); }
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .about-image-stack { position: relative; height: 500px; }
+    .about-img-main {
+      position: absolute;
+      top: 0; left: 0;
+      width: 75%; height: 380px;
+      border-radius: var(--radius-lg);
+      object-fit: cover;
+      box-shadow: var(--shadow-lg);
+    }
+    .about-img-secondary {
+      position: absolute;
+      bottom: 0; right: 0;
+      width: 55%; height: 240px;
+      border-radius: var(--radius-lg);
+      object-fit: cover;
+      box-shadow: var(--shadow-md);
+      border: 4px solid var(--ivory);
+    }
+    .about-badge-float {
+      position: absolute;
+      top: 50%; left: 68%;
+      transform: translate(-50%,-50%);
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 1.2rem 1.5rem;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+      z-index: 2;
+      border: 1px solid rgba(255,255,255,.7);
+    }
+    .about-badge-number {
+      font-family: var(--font-serif);
+      font-size: 2rem; font-weight: 700;
+      color: var(--brown); line-height: 1;
+    }
+    .about-badge-text {
+      font-size: .72rem;
+      color: var(--text-light);
+      font-weight: 500;
+      letter-spacing: .06em;
+    }
+    .about-content { max-width: 500px; }
+    .about-quote {
+      background: linear-gradient(135deg, var(--blush), var(--gold-pale));
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-left: 4px solid var(--gold);
+    }
+    .about-quote p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--brown);
+      line-height: 1.6;
+    }
+    .about-tags { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.5rem; }
+    .tag {
+      background: var(--blush);
+      color: var(--brown);
+      font-size: .78rem;
+      font-weight: 500;
+      padding: .35rem .9rem;
+      border-radius: 99px;
+    }
+
+    /* ===========================
+       TESTIMONIALS
+    =========================== */
+    #testimonials {
+      padding: 6rem 0;
+      background: linear-gradient(135deg, var(--brown) 0%, var(--brown-dark) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    #testimonials::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle,rgba(212,175,55,.15) 0%,transparent 70%);
+      border-radius: 50%;
+    }
+    #testimonials .section-title  { color: var(--ivory); }
+    #testimonials .section-subtitle { color: rgba(255,253,248,.65); }
+    #testimonials .section-tag {
+      background: rgba(212,175,55,.2);
+      color: var(--gold-light);
+      border: 1px solid rgba(212,175,55,.3);
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1.75rem;
+      margin-top: 3rem;
+    }
+    .testimonial-card {
+      background: rgba(255,255,255,.07);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      transition: var(--transition);
+    }
+    .testimonial-card:hover {
+      background: rgba(255,255,255,.12);
+      transform: translateY(-5px);
+      box-shadow: 0 20px 60px rgba(0,0,0,.2);
+    }
+    .stars { display: flex; gap: .2rem; margin-bottom: 1rem; }
+    .stars span { color: var(--gold); font-size: 1.1rem; }
+    .testimonial-text {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.02rem;
+      color: rgba(255,253,248,.9);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+    .testimonial-author { display: flex; align-items: center; gap: .75rem; }
+    .author-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blush-deep), var(--gold));
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 1.1rem; color: white; font-weight: 600;
+      flex-shrink: 0;
+    }
+    .author-name    { font-weight: 600; font-size: .9rem; color: var(--ivory); }
+    .author-occasion { font-size: .75rem; color: rgba(255,253,248,.5); }
+
+    /* ===========================
+       INSTAGRAM GALLERY
+    =========================== */
+    #instagram { padding: 6rem 0; background: var(--ivory); }
+    .gallery-masonry {
+      columns: 3;
+      column-gap: 1.25rem;
+      margin-top: 3rem;
+    }
+    .gallery-item {
+      break-inside: avoid;
+      margin-bottom: 1.25rem;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .gallery-item:hover { transform: scale(1.02); box-shadow: var(--shadow-md); }
+    .gallery-item img {
+      width: 100%; display: block;
+      transition: transform .5s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-item-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top,rgba(58,42,30,.6) 0%,transparent 60%);
+      opacity: 0; transition: opacity .4s;
+      display: flex; align-items: flex-end;
+      padding: 1rem;
+    }
+    .gallery-item:hover .gallery-item-overlay { opacity: 1; }
+    .gallery-ig-icon { color: white; font-size: 1.5rem; }
+    .gallery-cta { text-align: center; margin-top: 3rem; }
+
+    /* ===========================
+       ORDER PROCESS
+    =========================== */
+    #process {
+      padding: 6rem 0;
+      background: linear-gradient(135deg,#fdf5e8 0%,#fff8f0 50%,#fce8ec 100%);
+    }
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 2rem;
+      margin-top: 3.5rem;
+      position: relative;
+    }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 3rem; left: 12%; right: 12%;
+      height: 2px;
+      background: linear-gradient(to right,var(--blush-deep),var(--gold),var(--sage),var(--blush-deep));
+      z-index: 0;
+    }
+    .process-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .step-number-wrap { position: relative; margin-bottom: 1.5rem; }
+    .step-circle {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: var(--shadow-soft);
+      position: relative; z-index: 1;
+      transition: var(--transition);
+    }
+    .process-step:hover .step-circle { transform: scale(1.1); box-shadow: var(--shadow-md); }
+    .step-circle-1 { background: linear-gradient(135deg, var(--blush), var(--blush-deep)); }
+    .step-circle-2 { background: linear-gradient(135deg, var(--gold-pale), var(--gold)); }
+    .step-circle-3 { background: linear-gradient(135deg, rgba(168,195,160,.4), var(--sage)); }
+    .step-circle-4 { background: linear-gradient(135deg, var(--brown-light), var(--brown)); }
+    .step-number {
+      position: absolute;
+      top: -6px; right: -6px;
+      width: 24px; height: 24px;
+      border-radius: 50%;
+      background: var(--brown);
+      color: var(--ivory);
+      font-size: .7rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      border: 2px solid var(--ivory);
+    }
+    .step-title {
+      font-family: var(--font-serif);
+      font-size: 1.1rem; font-weight: 600;
+      color: var(--text-dark); margin-bottom: .5rem;
+    }
+    .step-desc { font-size: .82rem; color: var(--text-light); line-height: 1.6; }
+
+    /* ===========================
+       CTA BANNER
+    =========================== */
+    #cta-banner {
+      padding: 5rem 0;
+      background: linear-gradient(135deg, var(--brown) 0%, #5a3825 50%, var(--brown-dark) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    #cta-banner::before, #cta-banner::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(212,175,55,.12);
+      filter: blur(60px);
+    }
+    #cta-banner::before { width: 500px; height: 500px; top: -200px; left: -100px; }
+    #cta-banner::after  { width: 400px; height: 400px; bottom: -200px; right: -80px; }
+    .cta-banner-inner { text-align: center; position: relative; z-index: 1; }
+    .cta-banner-inner .section-tag {
+      background: rgba(212,175,55,.2);
+      color: var(--gold-light);
+      border: 1px solid rgba(212,175,55,.3);
+    }
+    .cta-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem,4.5vw,3.2rem);
+      font-weight: 700;
+      color: var(--ivory); line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .cta-title em { color: var(--gold-light); }
+    .cta-subtitle {
+      font-size: 1.05rem;
+      color: rgba(255,253,248,.72);
+      max-width: 480px; margin: 0 auto 2.5rem;
+      line-height: 1.7;
+    }
+    .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+    .cta-deco {
+      position: absolute;
+      font-size: 4rem;
+      opacity: .08;
+      pointer-events: none;
+    }
+    .cta-deco.d1 { top: 1rem; left: 5%; }
+    .cta-deco.d2 { bottom: 1rem; right: 5%; }
+    .cta-deco.d3 { top: 50%; right: 8%; transform: translateY(-50%) rotate(15deg); font-size: 6rem; }
+    .cta-deco.d4 { top: 50%; left: 8%; transform: translateY(-50%) rotate(-15deg); font-size: 5rem; }
+
+    /* ===========================
+       FOOTER
+    =========================== */
+    #footer {
+      background: var(--text-dark);
+      color: var(--ivory);
+      padding: 4rem 0 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+    .footer-brand .logo-main {
+      font-family: var(--font-serif);
+      font-size: 1.8rem; font-weight: 700;
+      color: var(--gold-light);
+      display: block; margin-bottom: .3rem;
+    }
+    .footer-brand .logo-tagline {
+      font-size: .65rem;
+      color: rgba(255,253,248,.4);
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      display: block; margin-bottom: 1rem;
+    }
+    .footer-brand-desc {
+      font-size: .87rem;
+      color: rgba(255,253,248,.55);
+      line-height: 1.7;
+      max-width: 280px; margin-bottom: 1.5rem;
+    }
+    .footer-social { display: flex; gap: .75rem; }
+    .social-btn {
+      width: 40px; height: 40px;
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; transition: var(--transition);
+    }
+    .social-btn-ig {
+      background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+      color: white;
+    }
+    .social-btn:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .footer-col h4 {
+      font-family: var(--font-serif);
+      font-size: 1rem; font-weight: 600;
+      color: var(--ivory);
+      margin-bottom: 1.25rem;
+      position: relative;
+      padding-bottom: .75rem;
+    }
+    .footer-col h4::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 30px; height: 2px;
+      background: var(--gold); border-radius: 99px;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: .6rem; }
+    .footer-links a {
+      font-size: .85rem;
+      color: rgba(255,253,248,.55);
+      transition: var(--transition);
+    }
+    .footer-links a:hover { color: var(--gold-light); padding-left: 4px; }
+    .footer-contact-item {
+      display: flex; align-items: flex-start;
+      gap: .75rem; margin-bottom: .85rem;
+    }
+    .footer-contact-icon { font-size: 1rem; margin-top: .1rem; flex-shrink: 0; }
+    .footer-contact-text {
+      font-size: .85rem;
+      color: rgba(255,253,248,.55);
+      line-height: 1.5;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,253,248,.08);
+      padding-top: 1.5rem;
+      display: flex; align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-bottom p { font-size: .8rem; color: rgba(255,253,248,.35); }
+    .footer-bottom-links { display: flex; gap: 1.5rem; }
+    .footer-bottom-links a {
+      font-size: .8rem; color: rgba(255,253,248,.35);
+      transition: var(--transition);
+    }
+    .footer-bottom-links a:hover { color: var(--gold-light); }
+
+    /* ===========================
+       SCROLL REVEAL
+    =========================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left {
+      opacity: 0; transform: translateX(-40px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right {
+      opacity: 0; transform: translateX(40px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+    .reveal-delay-4 { transition-delay: .4s; }
+    .reveal-delay-5 { transition-delay: .5s; }
+    .reveal-delay-6 { transition-delay: .6s; }
+
+    /* Ripple keyframe */
+    @keyframes rippleAnim { to { transform: scale(60); opacity: 0; } }
+
+    /* ===========================
+       RESPONSIVE
+    =========================== */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; padding: 7rem 0 4rem; }
+      .hero-visual { order: -1; }
+      .hero-image-wrap { transform: none; max-width: 600px; margin: 0 auto; }
+      .hero-image-wrap img { height: 380px; }
+      .collections-grid { grid-template-columns: repeat(2,1fr); }
+      .why-us-inner { grid-template-columns: 1fr; }
+      .about-inner { grid-template-columns: 1fr; gap: 3rem; }
+      .about-image-stack { height: 380px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta .btn-instagram { display: none; }
+      #mobile-menu-btn { display: flex; }
+      .hero-title { font-size: 2.2rem; }
+      .collections-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .gallery-masonry { columns: 2; }
+      .process-steps { grid-template-columns: repeat(2,1fr); }
+      .process-steps::before { display: none; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .why-features-grid { grid-template-columns: 1fr; }
+      .float-card-1, .float-card-2 { display: none; }
+    }
+    @media (max-width: 480px) {
+      .container { padding: 0 1.25rem; }
+      .hero-buttons { flex-direction: column; }
+      .hero-stats { gap: 1.5rem; }
+      .gallery-masonry { columns: 1; }
+      .cta-buttons { flex-direction: column; align-items: center; }
+      .process-steps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo" aria-label="Peek A Scoop home">
+          <span class="logo-main">🎁 Peek A Scoop</span>
+          <span class="logo-tagline">Handcrafted Hampers</span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#hero" id="nav-home">Home</a></li>
+          <li><a href="#collections" id="nav-hampers">Hampers</a></li>
+          <li><a href="#collections" id="nav-return">Return Gifts</a></li>
+          <li><a href="#why-us" id="nav-wholesale">Wholesale</a></li>
+          <li><a href="#about" id="nav-about">About</a></li>
+          <li><a href="#footer" id="nav-contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram btn-sm" id="nav-instagram-cta">
+            <span>📸</span> Order on Instagram
+          </a>
+          <button id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div id="mobile-nav" role="navigation" aria-label="Mobile navigation">
+    <a href="#hero">Home</a>
+    <a href="#collections">Hampers</a>
+    <a href="#collections">Return Gifts</a>
+    <a href="#why-us">Wholesale</a>
+    <a href="#about">About</a>
+    <a href="#footer">Contact</a>
+    <a href="https://www.instagram.com/" target="_blank" class="btn btn-instagram btn-sm" style="margin-top:.5rem">📸 Order on Instagram</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Hero section">
+    <div class="hero-bg-orb orb1" aria-hidden="true"></div>
+    <div class="hero-bg-orb orb2" aria-hidden="true"></div>
+    <div class="hero-bg-orb orb3" aria-hidden="true"></div>
+    <span class="hero-deco d1" aria-hidden="true">🌸</span>
+    <span class="hero-deco d2" aria-hidden="true">🎀</span>
+    <span class="hero-deco d3" aria-hidden="true">✨</span>
+
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">🎁 &nbsp; Curated with Love</div>
+          <h1 class="hero-title">
+            Thoughtfully Curated<br>Hampers for <em>Every</em><br><span class="gw">Celebration</span>
+          </h1>
+          <p class="hero-subtitle">
+            From birthdays and baby showers to weddings and festive occasions, Peek A Scoop creates handcrafted hampers that make every gift unforgettable.
+          </p>
+          <div class="hero-buttons">
+            <a href="#collections" class="btn btn-primary" id="hero-explore-btn">✨ Explore Collection</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-customize-btn">🎨 Customize Your Hamper</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="500">500+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="50">50+</span>
+              <span class="stat-label">Hamper Designs</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="100">100%</span>
+              <span class="stat-label">Handcrafted</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img
+              src="images/hero_hamper.jpg"
+              alt="Beautifully curated gift hamper with ribbons, flowers, chocolates, and candles"
+            />
+            <div class="hero-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="hero-float-card float-card-1">
+            <div class="float-card-icon">🌸</div>
+            <div class="float-card-label">Craftsmanship</div>
+            <div class="float-card-value">Handmade with Love</div>
+          </div>
+          <div class="hero-float-card float-card-2">
+            <div class="float-card-icon">🎀</div>
+            <div class="float-card-label">Every Order</div>
+            <div class="float-card-value">Fully Customizable</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE BAND -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">🎁 Birthday Hampers</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🌸 Baby Shower Gifts</span><span class="marquee-dot"></span>
+      <span class="marquee-item">💍 Wedding Return Gifts</span><span class="marquee-dot"></span>
+      <span class="marquee-item">✨ Festive Hampers</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🏢 Corporate Gifting</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🎨 Personalized Gifts</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🕯️ Handcrafted with Love</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🎀 Premium Packaging</span><span class="marquee-dot"></span>
+      <!-- Duplicate for infinite loop -->
+      <span class="marquee-item">🎁 Birthday Hampers</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🌸 Baby Shower Gifts</span><span class="marquee-dot"></span>
+      <span class="marquee-item">💍 Wedding Return Gifts</span><span class="marquee-dot"></span>
+      <span class="marquee-item">✨ Festive Hampers</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🏢 Corporate Gifting</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🎨 Personalized Gifts</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🕯️ Handcrafted with Love</span><span class="marquee-dot"></span>
+      <span class="marquee-item">🎀 Premium Packaging</span><span class="marquee-dot"></span>
+    </div>
+  </div>
+
+  <!-- COLLECTIONS -->
+  <section id="collections" aria-label="Featured Collections">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">🎁 Our Collections</div>
+        <h2 class="section-title">Curated for Every <em>Celebration</em></h2>
+        <p class="section-subtitle">From intimate birthdays to grand weddings, find the perfect handcrafted hamper for every occasion.</p>
+      </div>
+      <div class="collections-grid">
+
+        <article class="collection-card reveal reveal-delay-1" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="images/birthday_hamper.jpg" alt="Elegant birthday gift hamper with macarons, teddy bear and ribbons" loading="lazy" />
+            <span class="card-badge">Most Loved</span>
+            <div class="card-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Birthday Hampers</h3>
+            <p class="card-desc">Make birthdays extra special with curated hampers filled with sweets, personalised trinkets, and beautiful blooms.</p>
+            <div class="card-footer">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="view-birthday-btn">View Collection</a>
+              <span class="card-arrow">Explore →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="collection-card reveal reveal-delay-2" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="images/baby_shower_hamper.jpg" alt="Sweet baby shower hamper with pastel colors and baby essentials" loading="lazy" />
+            <span class="card-badge">Trending</span>
+            <div class="card-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Baby Shower Hampers</h3>
+            <p class="card-desc">Welcome the little one with adorable hampers filled with organic essentials, soft toys, and pastel-hued keepsakes.</p>
+            <div class="card-footer">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="view-baby-btn">View Collection</a>
+              <span class="card-arrow">Explore →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="collection-card reveal reveal-delay-3" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="images/wedding_gifts.jpg" alt="Elegant blush pink and gold wedding return gift boxes" loading="lazy" />
+            <span class="card-badge">Bestseller</span>
+            <div class="card-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Wedding Return Gifts</h3>
+            <p class="card-desc">Delight your guests with luxuriously packaged return gifts that reflect your wedding's elegance and gratitude.</p>
+            <div class="card-footer">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="view-wedding-btn">View Collection</a>
+              <span class="card-arrow">Explore →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="collection-card reveal reveal-delay-4" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="images/festive_hamper.jpg" alt="Festive Diwali gift hamper with diyas, sweets and golden packaging" loading="lazy" />
+            <span class="card-badge">Seasonal</span>
+            <div class="card-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Festive Hampers</h3>
+            <p class="card-desc">Celebrate Diwali, Eid, Christmas and every festival with richly curated hampers that honour tradition beautifully.</p>
+            <div class="card-footer">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="view-festive-btn">View Collection</a>
+              <span class="card-arrow">Explore →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="collection-card reveal reveal-delay-5" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="images/corporate_gifts.jpg" alt="Premium corporate gift box with artisan tea and branded items" loading="lazy" />
+            <span class="card-badge">Bulk Orders</span>
+            <div class="card-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Corporate Gift Boxes</h3>
+            <p class="card-desc">Leave a lasting impression with premium branded gift boxes tailored for employee appreciation and client gifting.</p>
+            <div class="card-footer">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="view-corporate-btn">View Collection</a>
+              <span class="card-arrow">Explore →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="collection-card reveal reveal-delay-6" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="images/personalized_hamper.jpg" alt="Personalized hamper with photo frame, monogram mug and notes" loading="lazy" />
+            <span class="card-badge">Custom</span>
+            <div class="card-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Personalized Hampers</h3>
+            <p class="card-desc">From monogram tags to custom messages and photos, create a uniquely personal hamper that tells your story.</p>
+            <div class="card-footer">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="view-personal-btn">View Collection</a>
+              <span class="card-arrow">Explore →</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why-us" aria-label="Why Choose Peek A Scoop">
+    <div class="container">
+      <div class="why-us-inner">
+        <div class="reveal-left">
+          <div class="section-tag">💛 Why We're Different</div>
+          <h2 class="section-title">Crafted with <em>Intention</em>,<br>Delivered with Love</h2>
+          <p class="section-subtitle" style="margin-bottom:2rem">
+            Every hamper is a labor of love — thoughtfully assembled, beautifully packaged, and designed to create a lasting memory.
+          </p>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="why-us-order-btn">🎁 Start Your Order</a>
+        </div>
+        <div class="why-features-grid reveal-right">
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon-wrap icon-blush">🤲</div>
+            <h3 class="feature-title">Handmade with Love</h3>
+            <p class="feature-desc">Every hamper is individually assembled by our artisans, ensuring each piece is placed with care and precision.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon-wrap icon-gold">🎨</div>
+            <h3 class="feature-title">Fully Customizable</h3>
+            <p class="feature-desc">Choose your theme, colours, contents and personal message. We bring your vision to life, exactly as you imagine.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon-wrap icon-sage">🎁</div>
+            <h3 class="feature-title">Premium Packaging</h3>
+            <p class="feature-desc">Our signature packaging is designed to impress before the gift is even opened — unboxing is part of the experience.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-4">
+            <div class="feature-icon-wrap icon-brown">📦</div>
+            <h3 class="feature-title">Bulk & Wholesale Orders</h3>
+            <p class="feature-desc">Planning a large event? We offer special pricing for bulk orders with consistent quality across every single hamper.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-label="About Peek A Scoop">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-image-stack reveal-left">
+          <img class="about-img-main"      src="images/gallery_floral_box.jpg"  alt="Floral gift box with fresh roses and ribbons" loading="lazy" />
+          <img class="about-img-secondary" src="images/gallery_wrapping.jpg"    alt="Artisan wrapping with sage green ribbon"      loading="lazy" />
+          <div class="about-badge-float">
+            <div class="about-badge-number">500+</div>
+            <div class="about-badge-text">Happy Customers</div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-tag">🌸 Our Story</div>
+          <h2 class="section-title">Every Gift<br>Tells a <em>Story</em></h2>
+          <p class="section-subtitle" style="margin-bottom:1.5rem">
+            Peek A Scoop believes every celebration deserves a thoughtful gift. We specialize in handcrafted hampers and return gifts designed with creativity, elegance, and attention to detail.
+          </p>
+          <p style="font-size:.9rem;color:var(--text-light);line-height:1.75;margin-bottom:1.5rem">
+            Whether it's a birthday, wedding, baby shower, festival, or corporate event, every hamper is curated to leave a lasting impression. We source premium products, design with purpose, and wrap with love.
+          </p>
+          <div class="about-quote">
+            <p>"A gift isn't just an object — it's a feeling, a memory, a moment of pure joy. That's what we craft at Peek A Scoop."</p>
+          </div>
+          <div class="about-tags">
+            <span class="tag">🎂 Birthday Hampers</span>
+            <span class="tag">👶 Baby Showers</span>
+            <span class="tag">💍 Weddings</span>
+            <span class="tag">✨ Festive Occasions</span>
+            <span class="tag">🏢 Corporate Gifting</span>
+            <span class="tag">🎨 Custom Orders</span>
+          </div>
+          <div style="margin-top:2rem">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="about-instagram-btn">📸 Follow Our Journey</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" aria-label="Customer Testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">⭐ Customer Love</div>
+        <h2 class="section-title">Words from Our <em>Happy</em> Customers</h2>
+        <p class="section-subtitle" style="margin:0 auto">Real stories from people who experienced the Peek A Scoop magic firsthand.</p>
+      </div>
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card reveal reveal-delay-1">
+          <div class="stars" aria-label="5 stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <blockquote class="testimonial-text">"The packaging was absolutely gorgeous and everyone loved the return gifts! We ordered 80 pieces for our daughter's naming ceremony and every single one was perfect."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">P</div>
+            <div>
+              <div class="author-name">Priya Sharma</div>
+              <div class="author-occasion">Baby Shower Return Gifts</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-2">
+          <div class="stars" aria-label="5 stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <blockquote class="testimonial-text">"My customized birthday hamper looked even better than I imagined. The attention to detail, the ribbon, the personalised tag — it was like unwrapping a dream!"</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">A</div>
+            <div>
+              <div class="author-name">Ananya Rao</div>
+              <div class="author-occasion">Custom Birthday Hamper</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-3">
+          <div class="stars" aria-label="5 stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <blockquote class="testimonial-text">"Professional service, beautiful presentation, and timely delivery. We ordered corporate hampers for 150 employees and the quality was consistent across all boxes!"</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">M</div>
+            <div>
+              <div class="author-name">Meera Krishnamurthy</div>
+              <div class="author-occasion">Corporate Gift Order</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM GALLERY -->
+  <section id="instagram" aria-label="Instagram Gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">📸 @PeekAScoop</div>
+        <h2 class="section-title">A Peek into Our <em>World</em></h2>
+        <p class="section-subtitle" style="margin:0 auto">Scroll through our gallery of handcrafted hampers, floral arrangements, and gift magic.</p>
+      </div>
+      <div class="gallery-masonry">
+        <div class="gallery-item reveal reveal-delay-1">
+          <img src="images/gallery_candles.jpg"           alt="Artisan scented candles with botanical dried flowers" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2">
+          <img src="images/birthday_hamper.jpg"           alt="Birthday hamper with teddy bear and pink ribbons" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-3">
+          <img src="images/gallery_chocolates.jpg"        alt="Luxury artisan chocolate truffles in pink gift box" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1">
+          <img src="images/gallery_floral_box.jpg"        alt="Gorgeous floral gift box with fresh roses" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2">
+          <img src="images/wedding_gifts.jpg"             alt="Blush pink and gold wedding return gift boxes" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-3">
+          <img src="images/gallery_teddy.jpg"             alt="Luxury teddy bear gift set in premium packaging" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1">
+          <img src="images/gallery_wrapping.jpg"          alt="Artisan gift wrapping with sage green ribbon" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2">
+          <img src="images/festive_hamper.jpg"            alt="Festive Diwali gift hamper with golden packaging" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-3">
+          <img src="images/gallery_festive_packaging.jpg" alt="Elegant festive packaging with dried orange slices" loading="lazy" />
+          <div class="gallery-item-overlay" aria-hidden="true"><span class="gallery-ig-icon">📸</span></div>
+        </div>
+      </div>
+      <div class="gallery-cta reveal">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram" id="gallery-instagram-btn">
+          📸 Visit Our Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER PROCESS -->
+  <section id="process" aria-label="How to Order">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">🎀 How It Works</div>
+        <h2 class="section-title">Your Gift Journey, <em>Simplified</em></h2>
+        <p class="section-subtitle" style="margin:0 auto">From your first message to the moment your loved one opens the hamper — we make it magical.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-number-wrap">
+            <div class="step-circle step-circle-1">🎨</div>
+            <span class="step-number">1</span>
+          </div>
+          <h3 class="step-title">Choose a Theme</h3>
+          <p class="step-desc">Browse our collections or share your vision — birthday, wedding, corporate, or a completely bespoke concept.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-number-wrap">
+            <div class="step-circle step-circle-2">💬</div>
+            <span class="step-number">2</span>
+          </div>
+          <h3 class="step-title">Customize Your Hamper</h3>
+          <p class="step-desc">DM us on Instagram with your preferences — items, colours, personal messages, quantity, and delivery date.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-number-wrap">
+            <div class="step-circle step-circle-3">🤲</div>
+            <span class="step-number">3</span>
+          </div>
+          <h3 class="step-title">We Handcraft It</h3>
+          <p class="step-desc">Our artisans carefully curate, assemble, and wrap your hamper with premium materials and loving attention to detail.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-number-wrap">
+            <div class="step-circle step-circle-4">❤️</div>
+            <span class="step-number">4</span>
+          </div>
+          <h3 class="step-title">Delivered with Love</h3>
+          <p class="step-desc">Your hamper arrives beautifully packaged, ready to be gifted and ready to make someone's day truly unforgettable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section id="cta-banner" aria-label="Call to action">
+    <span class="cta-deco d1" aria-hidden="true">🌸</span>
+    <span class="cta-deco d2" aria-hidden="true">🎁</span>
+    <span class="cta-deco d3" aria-hidden="true">🎀</span>
+    <span class="cta-deco d4" aria-hidden="true">✨</span>
+    <div class="container">
+      <div class="cta-banner-inner reveal">
+        <div class="section-tag">💌 Let's Create Magic</div>
+        <h2 class="cta-title">Ready to Create Your<br><em>Perfect Gift?</em></h2>
+        <p class="cta-subtitle">Let's design a hamper that's as special as your occasion. Message us on Instagram and we'll make it happen.</p>
+        <div class="cta-buttons">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram" id="cta-instagram-btn">📸 Message on Instagram</a>
+          <a href="mailto:hello@peekascoop.com" class="btn btn-outline-white" id="cta-contact-btn">✉️ Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-main">🎁 Peek A Scoop</span>
+          <span class="logo-tagline">Handcrafted Hampers</span>
+          <p class="footer-brand-desc">Creating beautifully curated gift hampers and return gifts for every celebration. Every hamper is handcrafted with love and delivered with care.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn social-btn-ig" id="footer-instagram-icon" aria-label="Follow on Instagram">📸</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#hero"        id="footer-home">→ Home</a></li>
+            <li><a href="#collections" id="footer-hampers">→ Hampers</a></li>
+            <li><a href="#collections" id="footer-return">→ Return Gifts</a></li>
+            <li><a href="#why-us"      id="footer-wholesale">→ Wholesale</a></li>
+            <li><a href="#about"       id="footer-about">→ About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul class="footer-links">
+            <li><a href="#collections" id="footer-birthday">→ Birthday Hampers</a></li>
+            <li><a href="#collections" id="footer-baby">→ Baby Shower Gifts</a></li>
+            <li><a href="#collections" id="footer-wedding">→ Wedding Gifts</a></li>
+            <li><a href="#collections" id="footer-festive">→ Festive Hampers</a></li>
+            <li><a href="#collections" id="footer-corporate">→ Corporate Boxes</a></li>
+            <li><a href="#collections" id="footer-personal">→ Personalized</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📸</span>
+            <span class="footer-contact-text">
+              <a href="https://www.instagram.com/" target="_blank" style="color:inherit">@PeekAScoop</a><br>Order via Instagram DM
+            </span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">✉️</span>
+            <span class="footer-contact-text"><a href="mailto:hello@peekascoop.com" style="color:inherit">hello@peekascoop.com</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📍</span>
+            <span class="footer-contact-text">Bangalore, India</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Peek A Scoop. All rights reserved. Made with ❤️ for gifting lovers.</p>
+        <div class="footer-bottom-links">
+          <a href="#" id="footer-privacy">Privacy Policy</a>
+          <a href="#" id="footer-terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // ——— NAVBAR SCROLL ———
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // ——— MOBILE MENU ———
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav     = document.getElementById('mobile-nav');
+    let menuOpen = false;
+
+    mobileMenuBtn.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      mobileNav.classList.toggle('open', menuOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', String(menuOpen));
+      const [s0, s1, s2] = mobileMenuBtn.querySelectorAll('span');
+      if (menuOpen) {
+        s0.style.transform = 'rotate(45deg) translate(5px,5px)';
+        s1.style.opacity   = '0';
+        s2.style.transform = 'rotate(-45deg) translate(5px,-5px)';
+      } else {
+        s0.style.transform = s2.style.transform = '';
+        s1.style.opacity   = '';
+      }
+    });
+
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuOpen = false;
+        mobileNav.classList.remove('open');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        const [s0, s1, s2] = mobileMenuBtn.querySelectorAll('span');
+        s0.style.transform = s2.style.transform = '';
+        s1.style.opacity   = '';
+      });
+    });
+
+    // ——— SCROLL REVEAL ———
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right')
+      .forEach(el => revealObserver.observe(el));
+
+    // ——— SMOOTH SCROLL ———
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', e => {
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ——— ORB PARALLAX ———
+    const orbs = document.querySelectorAll('.hero-bg-orb');
+    document.addEventListener('mousemove', e => {
+      const dx = (e.clientX - window.innerWidth  / 2) / window.innerWidth;
+      const dy = (e.clientY - window.innerHeight / 2) / window.innerHeight;
+      orbs.forEach((orb, i) => {
+        const f = (i + 1) * 12;
+        orb.style.transform = `translate(${dx * f}px,${dy * f}px)`;
+      });
+    });
+
+    // ——— HERO 3D TILT ———
+    const heroWrap = document.querySelector('.hero-image-wrap');
+    if (heroWrap) {
+      heroWrap.addEventListener('mousemove', e => {
+        const r  = heroWrap.getBoundingClientRect();
+        const dx = (e.clientX - r.left  - r.width  / 2) / (r.width  / 2);
+        const dy = (e.clientY - r.top   - r.height / 2) / (r.height / 2);
+        heroWrap.style.transform = `perspective(1000px) rotateY(${dx*6}deg) rotateX(${-dy*4}deg)`;
+      });
+      heroWrap.addEventListener('mouseleave', () => {
+        heroWrap.style.transform = 'perspective(1000px) rotateY(-3deg) rotateX(2deg)';
+      });
+    }
+
+    // ——— CARD RIPPLE ———
+    document.querySelectorAll('.collection-card, .feature-card').forEach(card => {
+      card.addEventListener('click', function(e) {
+        const ripple = document.createElement('div');
+        Object.assign(ripple.style, {
+          position: 'absolute',
+          borderRadius: '50%',
+          width: '10px', height: '10px',
+          background: 'rgba(212,175,55,.3)',
+          transform: 'scale(0)',
+          animation: 'rippleAnim .6s ease-out forwards',
+          left: e.offsetX + 'px',
+          top:  e.offsetY + 'px',
+          pointerEvents: 'none',
+          zIndex: '10'
+        });
+        this.style.position = 'relative';
+        this.style.overflow = 'hidden';
+        this.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 700);
+      });
+    });
+
+    // ——— NUMBER COUNTER ———
+    const counterObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el     = entry.target;
+        const raw    = el.getAttribute('data-target') || el.textContent.replace(/\D/g,'');
+        const suffix = el.textContent.replace(/[\d]/g,'');
+        const goal   = parseInt(raw, 10);
+        let cur      = 0;
+        const step   = Math.max(1, Math.ceil(goal / 60));
+        const timer  = setInterval(() => {
+          cur += step;
+          if (cur >= goal) { cur = goal; clearInterval(timer); }
+          el.textContent = cur + suffix;
+        }, 25);
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: .5 });
+
+    document.querySelectorAll('.stat-number').forEach(el => counterObserver.observe(el));
+  </script>
+</body>
+</html>
